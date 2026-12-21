@@ -6,74 +6,9 @@
     "auditLog": "/home/runner/work/juejin-helper/juejin-helper/logs/.6f6058a1f012de4bc02592fe4241f8b8753e6e09-audit.json",
     "files": [
         {
-            "date": 1794218539558,
-            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-11-09",
-            "hash": "4275e4e0a31749f02cd201ed4ec0a64f43abb6b57270ded4a2d241491c3406c3"
-        },
-        {
-            "date": 1794305479665,
-            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-11-10",
-            "hash": "4eb9611ff58003ddcb38ecd0495f14cf3361e379f088f80f4d7b0b2beebff8d9"
-        },
-        {
-            "date": 1794390064701,
-            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-11-11",
-            "hash": "e76e45c54d50b9e73022070ed27c3f5096a7d65e33d53cb6b54fed1b2c36b918"
-        },
-        {
-            "date": 1794477665720,
-            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-11-12",
-            "hash": "3c904ac13a5d68a610512a296ed5e1a8231037012ac94e7fc2f0856dc94fe361"
-        },
-        {
-            "date": 1794563379334,
-            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-11-13",
-            "hash": "19270a8d1c352e87efcd6f198da5e1d7cee290f5b774857d295f168cf1abc835"
-        },
-        {
-            "date": 1794647550528,
-            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-11-14",
-            "hash": "0da9cab02108e351b8b73ec9d5724be9e64ed6ae6bfca80c4c752753d169e9b8"
-        },
-        {
-            "date": 1794735754913,
-            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-11-15",
-            "hash": "67aaf8e17030d60c9eb8c129d77f5772779a19fab188fc3c1e9b6e51a6e27e78"
-        },
-        {
-            "date": 1794823170974,
-            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-11-16",
-            "hash": "039f89cef1155316a5f1dd04224f25dcf798f2e76deb9e7baf59fe1234df03ad"
-        },
-        {
-            "date": 1794912956373,
-            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-11-17",
-            "hash": "dd0a593b783d8e1024e5a4248cf528fdabd5168f1129c9e99427a708dad91909"
-        },
-        {
-            "date": 1794997665529,
-            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-11-18",
-            "hash": "461b11fe9239ade2aa97e3168a38bae59b8427b6a72304404529e0375519fe96"
-        },
-        {
-            "date": 1795084471352,
-            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-11-19",
-            "hash": "28b0eaebebe39774554b1668529b5ccc9302f1fcdeaecb87cd8c2b0ce6077684"
-        },
-        {
-            "date": 1795169725763,
-            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-11-20",
-            "hash": "7c7727496a8270c4c1cbd8bb0128eccfc94b34bfd61ca3ef1cef96faa8c185d6"
-        },
-        {
-            "date": 1795255232235,
-            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-11-21",
-            "hash": "12824cf7e97e307737895e351cc00434267ceaabdde276d70ce87f4dd69ebc50"
-        },
-        {
-            "date": 1795341722568,
-            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-11-22",
-            "hash": "dd681e0c889625b38a5591af62cf0660976b066f78f045a991324deca8fc2652"
+            "date": 1797817503162,
+            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-12-21",
+            "hash": "edb3a8bbb40859c5380ba4ef5a187fc8a004f2617d308b00c4ebbda6c796c924"
         }
     ],
     "hashType": "sha256"
