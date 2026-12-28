@@ -39,6 +39,11 @@
             "date": 1798362528379,
             "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-12-27",
             "hash": "5733660bcbd4cbc5d7c57bf47e39b198620073bd726f9ab2f59b8af480d3b7ef"
+        },
+        {
+            "date": 1798452316833,
+            "name": "/home/runner/work/juejin-helper/juejin-helper/logs/combined.log.2026-12-28",
+            "hash": "80864d89557a277ddd2bc6a33ca8780345f5b2f0519e3cf541f2f5a4e69a7f3a"
         }
     ],
     "hashType": "sha256"
